@@ -5,4 +5,12 @@ Instructions for running the client on Windows
 Install Visual C++ Express
 
 Install Allegro
+---------------
+
 http://wiki.allegro.cc/index.php?title=Allegro_5#Windows
+Extract the directory and rename it allegro, so that bin, include, and lib are inside it.
+Copy allegro to the root of your C: drive.
+
+Find the Debug directory in the VC++ project directory. (You may have to try compiling the project to create the directory)
+Copy allegro-5.0.8-monolith-md-debug.dll from C:\allegro\bin to that directory. 
+
