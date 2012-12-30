@@ -12,5 +12,7 @@ Extract the directory and rename it allegro, so that bin, include, and lib are i
 Copy allegro to the root of your C: drive.
 
 Find the Debug directory in the VC++ project directory. (You may have to try compiling the project to create the directory)
-Copy allegro-5.0.8-monolith-md-debug.dll from C:\allegro\bin to that directory. 
+Copy allegro-5.0.8-monolith-md-debug.dll from C:\allegro\bin to that directory.
+
+If the latest version of allegro is no longer 5.0.8, the project properties will have to be updated accordingly.
 
