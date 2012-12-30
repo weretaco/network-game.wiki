@@ -1,0 +1,8 @@
+Welcome to the network-game wiki!
+
+Instructions for running the client on Windows
+
+Install Visual C++ Express
+
+Install Allegro
+http://wiki.allegro.cc/index.php?title=Allegro_5#Windows
