@@ -22,7 +22,7 @@ If the latest version of allegro is no longer 5.0.8, the project properties will
 Ubuntu
 ------
 
-http://wiki.allegro.cc/index.php?title=Ubuntu_and_Allegro
+http://wiki.allegro.cc/index.php?title=Ubuntu_and_Allegro_5
 
 Use ccmake instead of cmake. Install it using "sudo apt-get install cmake-curses-gui".
 Then, run "ccmake -DCMAKE_INSTALL_PREFIX=/usr .."
