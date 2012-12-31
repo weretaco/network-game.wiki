@@ -7,6 +7,9 @@ Install Visual C++ Express
 Install Allegro
 ---------------
 
+Windows 7
+---------
+
 http://wiki.allegro.cc/index.php?title=Allegro_5#Windows
 Extract the directory and rename it allegro, so that bin, include, and lib are inside it.
 Copy allegro to the root of your C: drive.
@@ -16,3 +19,7 @@ Copy allegro-5.0.8-monolith-md-debug.dll from C:\allegro\bin to that directory.
 
 If the latest version of allegro is no longer 5.0.8, the project properties will have to be updated accordingly.
 
+Ubuntu
+------
+
+Coming Soon
