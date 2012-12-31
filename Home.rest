@@ -22,4 +22,4 @@ If the latest version of allegro is no longer 5.0.8, the project properties will
 Ubuntu
 ------
 
-Coming Soon
+http://wiki.allegro.cc/index.php?title=Ubuntu_and_Allegro
