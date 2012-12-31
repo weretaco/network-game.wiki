@@ -23,3 +23,7 @@ Ubuntu
 ------
 
 http://wiki.allegro.cc/index.php?title=Ubuntu_and_Allegro
+
+Use ccmake instead of cmake. Install it using "sudo apt-get install cmake-curses-gui".
+Then, run "ccmake -DCMAKE_INSTALL_PREFIX=/usr .."
+Wheb using ccmake, enable static libraries by toggling the shared flag to OFF.
