@@ -1,6 +1,6 @@
 Welcome to the network-game wiki!
 
-[Algorithms](Algorithms)
+[Player Movement Algorithm](Algorithms)
 
 Instructions for running the client on Windows
 
