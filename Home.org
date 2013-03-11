@@ -1,5 +1,7 @@
 Welcome to the network-game wiki!
 
+[Player Movement Algorithm](Algorithms)
+
 Instructions for running the client on Windows
 
 Install Visual C++ Express
