@@ -1,6 +1,6 @@
 Welcome to the network-game wiki!
 
-[A](Algorithms)
+[A](wiki/Algorithms)
 
 Instructions for running the client on Windows
 
