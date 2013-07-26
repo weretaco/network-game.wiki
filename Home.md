@@ -21,6 +21,8 @@ Copy allegro-5.0.8-monolith-md-debug.dll from C:\allegro\bin to that directory.
 
 If the latest version of allegro is no longer 5.0.8, the project properties will have to be updated accordingly.
 
+Direct Allegro Download Link: https://www.allegro.cc/files/
+
 Ubuntu
 ------
 
