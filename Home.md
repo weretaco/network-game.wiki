@@ -31,3 +31,8 @@ http://wiki.allegro.cc/index.php?title=Ubuntu_and_Allegro_5
 Use ccmake instead of cmake. Install it using "sudo apt-get install cmake-curses-gui".
 Then, run "ccmake -DCMAKE_INSTALL_PREFIX=/usr .."
 When using ccmake, enable static libraries by toggling the shared flag to OFF.
+
+OSX
+------
+
+http://wiki.allegro.cc/index.php?title=Install_Allegro5_From_GIT/OSX
