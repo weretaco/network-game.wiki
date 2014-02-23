@@ -36,3 +36,6 @@ OSX
 ------
 
 http://wiki.allegro.cc/index.php?title=Install_Allegro5_From_GIT/OSX
+
+// mentions prereqs for some required parts of allegro (like alegro_ttf)
+http://stefanhendriks.wordpress.com/2013/01/11/getting-started-with-allegro-5-1-on-mac-os-x-10-8-xcode-4-5-and-homebrew/
