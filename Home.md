@@ -6,6 +6,9 @@ Instructions for running the client on Windows
 
 Install Visual C++ Express
 
+Follow the steps at https://help.github.com/articles/set-up-git/ to install git.
+
+Checkout the code using 
 Install Allegro
 ---------------
 
